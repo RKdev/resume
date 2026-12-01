@@ -10,7 +10,7 @@ Platform and infrastructure engineer with 20 years in technology, from server ra
 
 ## Skills
 
-- **Platform:** Kubernetes (GKE), Docker, Helm, NGINX ingress, cert-manager, Prometheus, Grafana, Linux, Terraform, ArgoCD
+- **Platform:** Kubernetes (GKE), Docker, Helm, NGINX ingress, cert-manager, Prometheus, Grafana, Datadog APM, Linux, Terraform, ArgoCD
 - **Google Cloud:** GKE, Cloud SQL, L7 load balancing, Cloud Armor, Identity-Aware Proxy, Compute Engine
 - **Data:** Airbyte, BigQuery, dbt, Dagster, PostgreSQL, Redis, SQL, Looker Studio
 - **Payments & billing:** Stripe (payments and invoicing), Braintree/PayPal, usage-based billing, NetSuite ERP integration
@@ -27,6 +27,7 @@ Platform and infrastructure engineer with 20 years in technology, from server ra
 
 - Created and ran three non-production GKE clusters alongside production, each with its own Cloud SQL instance, handling deploys, upgrades and troubleshooting across the fleet; one became a pre-production environment that replaced staging, refreshed with scrubbed production data and used by about 10 developers and 3–4 QA testers.
 - Delivered the infrastructure side of a company-wide SOC 2 effort, consolidating per-app ingresses into one GCP L7 load balancer with Cloud Armor WAF rules and rate limiting, and ran the annual backup-and-restore test used as audit evidence.
+- Gave developers real visibility into slow requests and database queries: added Datadog tracing to the Go backend with Orchestrion and extended it to PostgreSQL through Datadog's go-pg integration, and the team used the traces to find bugs in the web and mobile apps; rolled the Datadog agent out to pre-production and production GKE clusters.
 - Moved the company's Retool internal-tools platform to a HIPAA-compliant self-hosted deployment on GKE so it could serve larger healthcare providers, with git-versioned apps and a per-environment instance; built its billing and finance tools.
 - Built a three-layer, ERP-agnostic integration (dbt/BigQuery, Python/Dagster) that moved billing for roughly 2,000 clients onto NetSuite in about seven weeks from first commit to production invoicing, with idempotent writes, verify-after-write, dead-letter handling and reconciliation tests; run with a planning agent directing multiple Claude Code agents.
 - Ran monthly billing (Go, Stripe) for more than five years across roughly 2,000 clients, verifying each 2–5 day cycle and catching most billing errors before invoices went out.
