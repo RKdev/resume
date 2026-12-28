@@ -6,17 +6,17 @@ Johnson City, TN (open to remote) · [keys@novelbusiness.llc](mailto:keys@novelb
 
 ## Summary
 
-Platform and infrastructure engineer with 20 years in technology, from server racks to cloud-native platforms. Spent eight years as the one-person ops function at a healthcare technology startup (HIPAA, SOC 2): bootstrapped and ran its Kubernetes platform on GCP, built and ran its ELT data platform, and wrote the Go services behind its telephony, payments and billing, including a NetSuite integration for roughly 2,000 clients. Lately building AI-assisted engineering workflows with Claude Code.
+Platform and infrastructure engineer with 20 years in technology, from server racks to cloud-native platforms. Spent eight years as the one-person ops function at a healthcare technology startup (HIPAA, SOC 2): bootstrapped and ran its Kubernetes platform on GCP, built and ran its ELT data platform, wrote the Go services behind its telephony, payments and billing, and moved billing for roughly 2,000 clients onto NetSuite. Lately building AI-assisted engineering workflows with Claude/Claude Code.
 
 ## Skills
 
-- **Platform:** Kubernetes (GKE), Docker, Helm, NGINX ingress, cert-manager, Prometheus, Grafana, Datadog APM, Linux, Terraform, ArgoCD
-- **Google Cloud:** GKE, Cloud SQL, L7 load balancing, Cloud Armor, Identity-Aware Proxy, Compute Engine
+- **Platform:** Kubernetes (GKE), Docker, Helm, NGINX ingress, cert-manager, Terraform, Argo CD, Prometheus, Grafana, Datadog APM, Linux
+- **Google Cloud:** GKE, Cloud SQL, IAM and Workload Identity, Secret Manager, L7 load balancing, Cloud Armor, Identity-Aware Proxy, Compute Engine
 - **Data:** Airbyte, BigQuery, dbt, Dagster, PostgreSQL, Redis, SQL, Looker Studio
 - **Payments & billing:** Stripe (payments and invoicing), Braintree/PayPal, usage-based billing, NetSuite ERP integration
 - **Languages:** Go, Python, Bash, SQL, JavaScript (Vue), PowerShell
 - **Security & compliance:** SOC 2 infrastructure controls, HIPAA (self-hosted internal tools), WAF and rate limiting, zero-trust access (IAP)
-- **AI-assisted engineering:** Claude Code, multi-agent development workflows
+- **AI-assisted engineering:** Claude/Claude Code, multi-agent development workflows, an AI gateway for LLM and speech providers in production
 - **Earlier stack:** Windows Server, virtual desktop infrastructure, Crestron and BiAmp AV systems
 
 ## Experience
